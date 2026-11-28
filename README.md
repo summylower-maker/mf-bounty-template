@@ -1,2 +1,22 @@
-# mf-bounty-template
-Reusable template for make.fun one-line bounty submissions.
+# make.fun one-line bounty template
+
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+A reusable template for make.fun one-line bounty submissions. The entry
+program reads a single line from `entry.txt` and writes it to
+`/output/entry.txt`.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+This writes the line from `entry.txt` to `/output/entry.txt`
+(or `./output/entry.txt` when `/output` is absent).
+
+## Swap in a new entry
+
+Edit `entry.txt` to the new one-line entry, commit, and submit the repo
+to the new bounty. `main.py` and this README stay the same.
