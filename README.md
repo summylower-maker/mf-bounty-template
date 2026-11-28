@@ -1,6 +1,8 @@
 # make.fun one-line bounty template
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907.svg)](https://make.fun)
+[![rank](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/summylower-maker/mf-bounty-template/rank.svg)](https://make.fun)
+[![reward](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/summylower-maker/mf-bounty-template/reward.svg)](https://make.fun)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A reusable template for make.fun one-line bounty submissions. The entry
