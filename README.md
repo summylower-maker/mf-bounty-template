@@ -20,3 +20,8 @@ This writes the line from `entry.txt` to `/output/entry.txt`
 
 Edit `entry.txt` to the new one-line entry, commit, and submit the repo
 to the new bounty. `main.py` and this README stay the same.
+
+## Current entry
+
+The entry in `entry.txt` is verified by running `python3 main.py` twice:
+both runs write byte-identical output to `/output/entry.txt`.
