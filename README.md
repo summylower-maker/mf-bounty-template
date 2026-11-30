@@ -1,8 +1,8 @@
 # make.fun one-line bounty template
 
-[![make.fun](https://make.fun/badge/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209.svg)](https://make.fun)
-[![rank](https://make.fun/badge/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209/summylower-maker/mf-bounty-template/rank.svg)](https://make.fun)
-[![reward](https://make.fun/badge/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209/summylower-maker/mf-bounty-template/reward.svg)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9.svg)](https://make.fun)
+[![rank](https://make.fun/badge/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9/summylower-maker/mf-bounty-template/rank.svg)](https://make.fun)
+[![reward](https://make.fun/badge/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9/summylower-maker/mf-bounty-template/reward.svg)](https://make.fun)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A reusable template for make.fun one-line bounty submissions. The entry
